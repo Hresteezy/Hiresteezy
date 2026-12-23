@@ -630,12 +630,19 @@ html{scroll-behavior:auto}
 .im2{scale:.965;transition:scale 1.3s var(--ez)}
 .im2.in{scale:1}
 @media(prefers-reduced-motion:reduce){.sw,.rv,.card.rv,.pill.rv,.bt.rv,.mfeat.rv,.scrub .w{opacity:1;transform:none;filter:none}.im,.im2{opacity:1;scale:1;transition:none}}
+
+/* ===== opening video intro (assets/intro.mp4: Hiresteezy logo animation) ===== */
+#ld.vid{background:radial-gradient(closest-side at 50% 50%,rgba(68,56,202,.07),rgba(68,56,202,0) 75%) #fffffd;transform:none;border-radius:0;transition:opacity .7s ease,visibility .7s ease}
+#ld.vid.go{transform:none;opacity:0;visibility:hidden;border-radius:0}
+#ld.vid video{display:block;width:min(100vw,1180px);height:auto;max-height:100vh;object-fit:contain;mix-blend-mode:multiply;pointer-events:none;animation:ldin .8s cubic-bezier(.22,.61,.36,1) both}
+@keyframes ldin{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#ld.vid video{animation:none}}
 </style>
 </head>
 <body><nav id="soc" aria-label="Social links"><a data-n="li" data-t="LinkedIn" href="https://www.linkedin.com/company/hiresteezy/" target="_blank" rel="noopener" aria-label="Hiresteezy on LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zM9.5 9.75h3.8v1.6h.05c.53-1 1.82-2.05 3.75-2.05 4 0 4.75 2.6 4.75 6V21h-4v-5c0-1.2 0-2.75-1.7-2.75s-1.95 1.3-1.95 2.65V21h-4V9.75z"/></svg></a><a data-n="ig" data-t="Instagram" href="https://www.instagram.com/hiresteezy/" target="_blank" rel="noopener" aria-label="Hiresteezy on Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.3a4.7 4.7 0 1 0 0 9.4 4.7 4.7 0 0 0 0-9.4zm0 7.75a3.05 3.05 0 1 1 0-6.1 3.05 3.05 0 0 1 0 6.1zM17.2 5.6a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2z"/><path d="M16.2 2H7.8A5.8 5.8 0 0 0 2 7.8v8.4A5.8 5.8 0 0 0 7.8 22h8.4a5.8 5.8 0 0 0 5.8-5.8V7.8A5.8 5.8 0 0 0 16.2 2zm4.1 14.2a4.1 4.1 0 0 1-4.1 4.1H7.8a4.1 4.1 0 0 1-4.1-4.1V7.8a4.1 4.1 0 0 1 4.1-4.1h8.4a4.1 4.1 0 0 1 4.1 4.1v8.4z"/></svg></a><a data-n="fb" data-t="Facebook" href="https://www.facebook.com/share/1KqDHbzhBR/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Hiresteezy on Facebook"><svg viewBox="0 0 24 24"><path d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c5.05-.5 9-4.76 9-9.95z"/></svg></a><a data-n="mp" data-t="Get Directions" data-cms-maps href="https://www.google.com/maps/search/?api=1&amp;query=Logix+Cyber+Park%2C+Sector+62%2C+Noida%2C+Uttar+Pradesh+201309" target="_blank" rel="noopener noreferrer" aria-label="Get directions to the Hiresteezy office on Google Maps"><svg viewBox="0 0 24 24"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></a><a data-n="wa" data-t="WhatsApp" id="soc-wa" hidden href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 14.95L2 22l5.2-1.5A9.9 9.9 0 1 0 12.04 2zm0 18.1c-1.5 0-2.9-.4-4.1-1.1l-.3-.2-3 .9.9-2.9-.2-.3a8.2 8.2 0 1 1 6.7 3.6zm4.5-6.1c-.25-.12-1.46-.72-1.69-.8-.23-.08-.39-.12-.56.12-.17.25-.64.8-.78.96-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.24-.74-.66-1.24-1.47-1.38-1.72-.14-.25-.02-.38.11-.5.11-.11.25-.29.37-.43.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.57c.12.17 1.75 2.67 4.24 3.75.59.26 1.06.41 1.42.52.6.19 1.14.16 1.57.1.48-.07 1.46-.6 1.67-1.17.2-.58.2-1.07.14-1.17-.06-.1-.23-.17-.48-.29z"/></svg></a></nav>
 
 <div id="sp" aria-hidden="true"></div>
-<div id="ld" aria-hidden="true"><div class="ln"><img data-logo alt="" width="84" height="84"><b>Hiresteezy</b><i></i></div></div>
+<div id="ld" class="vid" aria-hidden="true"><video id="ldv" muted playsinline autoplay preload="auto" disablepictureinpicture tabindex="-1" src="assets/intro.mp4"></video></div>
 <a class="skip" href="#" onclick="event.preventDefault();document.getElementById('main').focus()">Skip to content</a>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -1431,10 +1438,113 @@ route();
  const o2=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");o2.unobserve(en.target)}}),{threshold:.1,rootMargin:"0px 0px -5% 0px"});
  ims.forEach(im=>{im.classList.add(im.closest(".rv")?"im2":"im");o2.observe(im)})})();
 
-/* intro: logo splash, then the hero reveals */
+/* intro: opening video (assets/intro.mp4), plays once, fades into the homepage. Set window.HIRESTEEZY_INTRO={enabled:false} to skip it. */
 let started=false;function begin(){if(started)return;started=true;$("#ld").classList.add("go");setTimeout(()=>{$("#ld").remove();startObs()},reduce?0:650)}
-if(reduce){begin()}else{const t0=performance.now();const fin=()=>setTimeout(begin,Math.max(0,1250-(performance.now()-t0)));
- document.readyState==="complete"?fin():addEventListener("load",fin);setTimeout(begin,3200)}
+{const V=$("#ldv"),IN=window.HIRESTEEZY_INTRO||{enabled:true};
+ let seen=false;try{seen=!!sessionStorage.getItem("hz_intro")&&!/[?&]intro=1/.test(location.search)}catch(e){}
+ if(reduce||!V||IN.enabled===false||seen){$("#ld").style.display="none";begin()}   /* already seen this visit, reduced motion, or disabled -> no intro */
+ else{try{sessionStorage.setItem("hz_intro","1")}catch(e){}
+  V.muted=true;const end=()=>begin();
+  V.addEventListener("ended",end);V.addEventListener("error",end);
+  const pr=V.play();if(pr&&pr.catch)pr.catch(end);          /* autoplay blocked -> straight to the homepage */
+  setTimeout(()=>{if(V.currentTime<.05)end()},3000);        /* video never started (slow network) -> homepage */
+  setTimeout(end,6000)}}
 </script>
+<!-- ===== Christmas layer (separate, self-contained). To turn it off set enabled:false below, or delete this whole block. ===== -->
+<script>
+window.HIRESTEEZY_XMAS=window.HIRESTEEZY_XMAS||{
+  enabled:true,      /* master switch: false = nothing is added to the page */
+  snow:true,         /* falling snow canvas */
+  santa:true,        /* Santa + gift at the bottom centre */
+  corners:false,     /* snow piles in the bottom corners (off) */
+  sparkles:false,    /* twinkling sparkles (off) */
+  lights:false,      /* soft festive glow (off) */
+  density:1          /* 0.5 = even lighter, 1 = default (very light), 2 = a bit more */
+};
+</script>
+<script>
+(function(){
+var C=window.HIRESTEEZY_XMAS;if(!C||!C.enabled)return;
+try{
+var reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+var css=`
+#xm,#xm *{pointer-events:none!important;user-select:none;-webkit-user-select:none}
+#xm{position:fixed;inset:0;z-index:450;overflow:hidden;contain:strict}
+#xm canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#xm .xl{position:absolute;inset:0;background:
+ radial-gradient(60% 38% at 50% 106%,rgba(255,196,120,.20),transparent 70%),
+ radial-gradient(34% 30% at 0% 100%,rgba(255,120,120,.12),transparent 70%),
+ radial-gradient(34% 30% at 100% 100%,rgba(90,200,160,.13),transparent 70%),
+ radial-gradient(70% 22% at 50% -6%,rgba(160,180,255,.14),transparent 70%)}
+#xm .xc{position:absolute;bottom:-2px;width:min(30vw,300px);height:auto;opacity:.98;filter:drop-shadow(0 -2px 6px rgba(110,125,220,.25))}
+#xm .xc.l{left:-2px}#xm .xc.r{right:-2px;transform:scaleX(-1)}
+#xmd{position:fixed;left:50%;bottom:0;width:clamp(300px,34vw,520px);height:auto;transform:translateX(-50%);z-index:140;pointer-events:none;user-select:none;-webkit-user-select:none;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
+#xm .xs svg{display:block;width:100%;height:auto;overflow:visible}
+#xm .xs .bob{animation:xbob 3.6s ease-in-out infinite;transform-origin:110px 170px}
+#xm .xs .wave{animation:xwave 1.5s ease-in-out infinite;transform-origin:82px 114px}
+#xm .xs .glow{animation:xglow 3s ease-in-out infinite}
+#xm .xsp{position:absolute;width:14px;height:14px;opacity:0;animation:xtw 3.2s ease-in-out infinite}
+#xm .xsp:before,#xm .xsp:after{content:"";position:absolute;left:50%;top:50%;background:#fff;border-radius:2px;box-shadow:0 0 8px 2px rgba(255,235,170,.9),0 0 2px rgba(120,130,220,.8);transform:translate(-50%,-50%)}
+#xm .xsp:before{width:2px;height:14px}#xm .xsp:after{width:14px;height:2px}
+@keyframes xbob{0%,100%{transform:translateY(0)}50%{transform:translateY(-2px)}}
+@keyframes xwave{0%,100%{transform:rotate(-16deg)}50%{transform:rotate(14deg)}}
+@keyframes xglow{0%,100%{opacity:.55}50%{opacity:1}}
+@keyframes xtw{0%,100%{opacity:0;transform:scale(.3) rotate(0)}50%{opacity:1;transform:scale(1) rotate(45deg)}}
+@media(max-width:700px){#xmd{width:112vw;left:-28vw;transform:none}}@media print{#xmd{display:none!important}}
+@media(prefers-reduced-motion:reduce){#xm .bob,#xm .wave,#xm .glow,#xm .xsp{animation:none!important}#xm .xsp{opacity:.8}}
+@media print{#xm{display:none!important}}
+`;
+var st=document.createElement("style");st.id="xm-css";st.textContent=css;document.head.appendChild(st);
+
+var root=document.createElement("div");root.id="xm";root.setAttribute("aria-hidden","true");
+var h='';
+if(C.lights)h+='<div class="xl"></div>';
+var mound=function(){return '<svg class="xc __S__" viewBox="0 0 300 120" preserveAspectRatio="none"><defs><linearGradient id="xmg__S__" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#dfe6fb"/></linearGradient></defs><path d="M0 120V70Q18 40 60 38Q96 36 120 56Q160 66 190 84Q230 96 300 100V120Z" fill="url(#xmg__S__)"/><path d="M0 120V82Q22 58 58 58Q92 58 112 74Q150 84 182 98Q220 108 300 110V120Z" fill="#fff" opacity=".9"/><circle cx="46" cy="50" r="3" fill="#fff"/><circle cx="84" cy="48" r="2.2" fill="#fff"/><circle cx="30" cy="64" r="2" fill="#fff"/></svg>'};
+if(C.corners){h+=mound().replace(/__S__/g,'l')+mound().replace(/__S__/g,'r')}
+if(C.sparkles){var sp=[[18,16,0],[27,60,1.1],[72,14,2.2],[83,52,.6],[8,38,1.8],[92,28,2.7],[46,8,.3],[60,70,1.5]];
+sp.forEach(function(s){h+='<i class="xsp" style="left:'+s[0]+'%;top:'+s[1]+'%;animation-delay:'+s[2]+'s;animation-duration:'+(2.6+s[2]%1.6)+'s"></i>'})}
+if(C.snow)h+='<canvas id="xmc"></canvas>';
+root.innerHTML=h;document.body.appendChild(root);
+if(C.santa){var im=new Image();im.id="xmd";im.alt="";im.width=1400;im.height=244;im.decoding="async";im.draggable=false;im.setAttribute("aria-hidden","true");im.src="assets/xmas-santa.webp";document.body.appendChild(im)}
+
+if(!C.snow)return;
+var cv=document.getElementById("xmc"),cx=cv.getContext("2d"),W=0,H=0,dpr=1,P=[],raf=0,last=0,run=true;
+function spr(w,fn){var c=document.createElement("canvas");c.width=c.height=w;fn(c.getContext("2d"),w);return c}
+var dot=spr(32,function(g,w){var r=g.createRadialGradient(w/2,w/2,0,w/2,w/2,w/2);r.addColorStop(0,"rgba(255,255,255,1)");r.addColorStop(.3,"rgba(255,255,255,1)");r.addColorStop(.5,"rgba(255,255,255,.95)");r.addColorStop(.72,"rgba(150,165,245,.55)");r.addColorStop(1,"rgba(150,165,245,0)");g.fillStyle=r;g.fillRect(0,0,w,w)});
+var glow=spr(64,function(g,w){var r=g.createRadialGradient(w/2,w/2,0,w/2,w/2,w/2);r.addColorStop(0,"rgba(255,255,255,.95)");r.addColorStop(.3,"rgba(255,255,255,.55)");r.addColorStop(.65,"rgba(160,175,255,.28)");r.addColorStop(1,"rgba(150,165,255,0)");g.fillStyle=r;g.fillRect(0,0,w,w)});
+function arm(g,len,w){g.beginPath();g.moveTo(0,0);g.lineTo(len,0);
+ [.45,.72].forEach(function(t,i){var x=len*t,b=len*(i?.2:.3);g.moveTo(x,0);g.lineTo(x+b*.7,-b);g.moveTo(x,0);g.lineTo(x+b*.7,b)});g.stroke()}
+var fl=[0,1].map(function(v){return spr(96,function(g,w){g.translate(w/2,w/2);g.lineCap="round";
+ [["rgba(100,115,225,.95)",5.2],["#fff",2.6]].forEach(function(s){g.strokeStyle=s[0];g.lineWidth=s[1]*(v?.8:1);
+  for(var i=0;i<6;i++){g.save();g.rotate(i*Math.PI/3);arm(g,w*.42,s[1]);g.restore()}});
+ g.fillStyle="#fff";g.beginPath();g.arc(0,0,3,0,7);g.fill()})});
+function mk(init){var p={};
+ if(Math.random()<.7){p.s=dot;p.z=2.9+Math.random()*3.1;p.v=20+Math.random()*30}
+ else{p.s=fl[Math.random()<.5?0:1];p.z=6.5+Math.random()*4;p.v=16+Math.random()*22;p.r=Math.random()*6.28;p.w=(Math.random()-.5)*.6}
+ p.a=.55+Math.random()*.3;
+ p.x=Math.random()*(W+80)-40;p.y=init?Math.random()*H:-20-Math.random()*H*.3;
+ p.d=(Math.random()-.5)*10;p.ph=Math.random()*6.28;p.sw=6+Math.random()*12;p.fq=.3+Math.random()*.6;return p}
+function size(){dpr=Math.min(window.devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=W*dpr;cv.height=H*dpr;cx.setTransform(dpr,0,0,dpr,0,0);
+ var n=Math.round(Math.min(100,Math.max(36,W*H/17000))*(C.density||1)*(W<640?.7:1));
+ while(P.length<n)P.push(mk(true));P.length=n;if(reduce)draw(0,true)}
+var T=0;
+function draw(dt,still){cx.clearRect(0,0,W,H);
+ for(var i=0;i<P.length;i++){var p=P[i];
+  if(!still){p.y+=p.v*dt;p.x+=(p.d+Math.sin(T*p.fq+p.ph)*p.sw)*dt;if(p.r!==undefined)p.r+=p.w*dt;
+   if(p.y>H+40||p.x<-80||p.x>W+80){P[i]=p=mk(false);if(p.x<0||p.x>W)p.x=Math.random()*W}}
+  var fade=p.y>H-60?Math.max(0,(H+10-p.y)/70):1;
+  cx.globalAlpha=p.a*fade;
+  if(p.r!==undefined){cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.drawImage(p.s,-p.z,-p.z,p.z*2,p.z*2);cx.restore()}
+  else cx.drawImage(p.s,p.x-p.z,p.y-p.z,p.z*2,p.z*2)}
+ cx.globalAlpha=1}
+function loop(ts){if(!run)return;var dt=Math.min((ts-last)/1000,.05);last=ts;T+=dt;draw(dt);raf=requestAnimationFrame(loop)}
+size();
+var rt;addEventListener("resize",function(){clearTimeout(rt);rt=setTimeout(size,150)});
+if(!reduce){raf=requestAnimationFrame(function(ts){last=ts;loop(ts)});
+ document.addEventListener("visibilitychange",function(){if(document.hidden){run=false;cancelAnimationFrame(raf)}else if(!run){run=true;last=performance.now();raf=requestAnimationFrame(loop)}})}
+}catch(e){try{console.warn("xmas layer off:",e)}catch(_){}}
+})();
+</script>
+
 </body>
 </html>
